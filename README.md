@@ -1,1 +1,1 @@
-# gs-extreme-motion-blur
+# to be released soon
