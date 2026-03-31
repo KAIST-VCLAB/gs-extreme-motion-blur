@@ -33,7 +33,7 @@ We recommend to use **Docker+CUDA**. For other environments, you can jump to the
 
 Inside the container, move to `/root/code` and follow the steps below.
 
-1. Make a directory named `data` and put the unzipped [example data](). Your file structure should be:
+1. Make a directory named `data` and put the unzipped [example data](https://drive.google.com/drive/folders/1wQhNAs-Y1NbYcwaXAsGwFSU0G4DkA2El?usp=sharing). Your file structure should be:
 
    ```
    .
