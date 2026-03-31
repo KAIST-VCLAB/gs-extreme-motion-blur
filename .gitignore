@@ -1,0 +1,20 @@
+data
+output
+submodules/*
+unimatch/pretrained/*
+*.pth
+*.sh
+
+# OS
+.DS_Store
+
+# python
+*.pyc
+__pycache__
+
+# IDE
+.vscode/settings.json
+.idea
+
+# misc
+.empty
