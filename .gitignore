@@ -3,7 +3,6 @@ output
 submodules/*
 unimatch/pretrained/*
 *.pth
-*.sh
 
 # OS
 .DS_Store
