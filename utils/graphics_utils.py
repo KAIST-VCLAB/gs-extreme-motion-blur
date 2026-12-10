@@ -159,7 +159,7 @@ def procrustes(S1, S2):
 
 def convert3x4_4x4(input):
     """
-    Make into homogeneous cordinates by adding [0, 0, 0, 1] to the bottom.
+    Make into homogeneous coordinates by adding [0, 0, 0, 1] to the bottom.
     :param input:  (N, 3, 4) or (3, 4) torch or np
     :return:       (N, 4, 4) or (4, 4) torch or np
     """

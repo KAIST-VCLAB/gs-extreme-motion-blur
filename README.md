@@ -86,7 +86,7 @@ Inside the container, move to `/root/code` and follow the steps below.
       python export_colmap_model.py --data data/Livingroom
       ```
 
-5. (Synthetic data only) Evaluate results. For evaluation, you need the converted COMLAP format.
+5. (Synthetic data only) Evaluate results. For evaluation, you need the converted COLMAP format.
       ```sh
       python evaluate.py --data data/Livingroom
       ```
